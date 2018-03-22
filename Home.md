@@ -42,3 +42,4 @@ If you take a look at the map below, you can see that our map turned out very po
 
 
 ### Conclusion
+We definitely could have used a more precise method as our method of inputting locations was very ineffective. Since the map is also slanted, the robot had a hard time locating where it wants to go.
