@@ -1,7 +1,9 @@
 ## RaceBot Lab Report
 
 ### Objective:
-The goal of this competition was to make a robot go around four pylons without hitting the cones or other things. The place we used as a competition ground is the second floor of csc.  
+The goal of this competition was to make a robot go around four pylons without hitting the cones or other things.
+The placed used as the competition ground is the second floor of CSC (computing science center)
+As shown by the picture below
 
 ### Background:
 We're given a robot part of the TurtleBot 2 Family, specifically the TurtleBot2
