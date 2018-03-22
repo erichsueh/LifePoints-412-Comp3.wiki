@@ -21,13 +21,13 @@ Our hypothesis is that if we enter in the coordinate for a robot to move, then i
 
 
 ### Approach:
-Our solution is to 
+Our solution is to borrow the acm algorithm that came along with Ros. 
 
 
 ### Final Results:
 
 Our robot did not work very well. It only made it around 3 of the 4 cones and didn't even finish a lap. 
-
+![Robot Map](https://cdn.discordapp.com/attachments/189921427716046848/426254178990424065/unknown.png)
 ### Analysis:
 
 
