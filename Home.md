@@ -5,6 +5,7 @@ The goal of this competition was to make a robot go around four pylons without h
 The placed used as the competition ground is the second floor of CSC (computing science center)
 As shown by the picture below
 ![Map of CSC](https://cdn.discordapp.com/attachments/189921427716046848/426253167626289152/unknown.png)
+
 The big red box is the area where the competition took place, and the yellow indicators are a rough estimate of where the pylons are.
 
 ### Background:
