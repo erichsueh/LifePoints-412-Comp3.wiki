@@ -22,12 +22,15 @@ Our hypothesis is that if we enter in the coordinate for a robot to move, then i
 
 ### Approach:
 Our solution is to borrow the acm algorithm that came along with Ros. 
+ACM is a ros package that uses a map and calculates both the starting position of the robot. ACM also uses the cost map in order to figure out where and how to navigate through an environment. 
 
 
 ### Final Results:
 
 Our robot did not work very well. It only made it around 3 of the 4 cones and didn't even finish a lap. 
-![Robot Map](https://cdn.discordapp.com/attachments/189921427716046848/426254178990424065/unknown.png)
+If you take a look at the map below, you can see that our map turned out very poorly. It is a very poor map because of time constraints as well as people walking through the hallway as we were recording the map. All of this contributes to a bad map. 
+![Poor Robot Map](https://cdn.discordapp.com/attachments/189921427716046848/426254178990424065/unknown.png)
+
 ### Analysis:
 
 
