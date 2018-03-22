@@ -9,6 +9,12 @@ As shown by the picture below
 The big red box is the area where the competition took place, and the yellow indicators are a rough estimate of where the pylons are.
 
 ### Background:
+In the real world., a robot is required to locate itself within a map and then plan its way to a set destination.
+We are trying to emulate both the mapping portion, as well as the cost planning portion and apply that upon our robot.
+If this is successful, then we're able to move onto more complex examples such as SLAM.
+SLAM otherwise known as Simultaneous localization and mapping, is a way for the robot to both map and localize itself.  
+
+### Material:
 We're given a robot part of the TurtleBot 2 Family, specifically the TurtleBot2
 As shown by the picture below. 
 ![Turtlebot family picture](http://www.turtlebot.com/assets/images/turtlebot_family.png)
